@@ -8,7 +8,9 @@ The short version: **Morse works entirely on your device and collects nothing.**
 
 ## Collection and Use
 
-We do not collect, store or transmit any personal information. Morse has no user accounts, no analytics, no advertising and no tracking of any kind. The app makes no network connections at all.
+We do not collect, store or transmit any personal information. Morse has no user accounts, no analytics, no advertising and no tracking of any kind.
+
+The app makes no network connections of its own. The only way anything leaves it is if you tap a link — see **Links out of the app** below.
 
 ## Your Messages
 
@@ -17,6 +19,24 @@ The messages you type, and the ones you key in and the app decodes, are stored o
 You can empty the conversation at any time with **Settings → Clear conversation**, and deleting the app deletes it with everything in it.
 
 Bear in mind what Morse is for: a message you send is light and sound, and anyone who can see the flash or hear the tone can read it. Morse is a way of signalling in the open, not a private channel.
+
+## What Is Kept on Your Device
+
+Alongside the conversation, Morse remembers a few small things in the app's own storage, none of which leave the device or are readable by us:
+
+- your settings — the dot length, and whether to use the flash, the tone, the screen and the dots-and-dashes readout;
+- that you have seen the first steps, so they do not open every launch;
+- the date you first used the app, and which of the three review prompts have already been shown.
+
+The date is there only so the app knows when a month, three months and six months have passed. It is a date in your device's storage, not a record of when or how often you use Morse, and deleting the app deletes it.
+
+## Rating and Reviews
+
+**Rate Morse** asks the system to show Apple's own rating prompt, or opens the app's page in the App Store. What you tap there, what you write, and whether you rate at all is between you and Apple: we never see it, and the app is not told what happened. Apple's handling of it is covered by [Apple's privacy policy](https://www.apple.com/legal/privacy/).
+
+## Links Out of the App
+
+The About screen links to the support email address and to this wiki, which is hosted on GitHub. Tapping one of them hands over to Mail, your browser or the App Store, and from that point you are using those services under their own terms, not ours. Morse tells them nothing about you beyond the address being opened.
 
 ## The Camera Flash
 
