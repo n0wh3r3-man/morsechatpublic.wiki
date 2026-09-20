@@ -14,15 +14,15 @@ The app makes no network connections of its own. The only way anything leaves it
 
 ## Your Messages
 
-The messages you type, and the ones you key in and the app decodes, are stored only on your device, inside the app's own storage. They are never uploaded.
+The messages you type, and the ones you key in and the app decodes, are stored only on your device, inside the app's own storage, grouped into the conversations they belong to. They are never uploaded.
 
-You can empty the conversation at any time with **Settings → Clear conversation**, and deleting the app deletes it with everything in it.
+You can delete a single conversation by swiping it away on the home screen, or all of them at once with **Settings → Delete all conversations**. Deleting the app deletes everything with it.
 
 Bear in mind what Nowhere Morse is for: a message you send is light and sound, and anyone who can see the flash or hear the tone can read it. It is a way of signalling in the open, not a private channel.
 
 ## What Is Kept on Your Device
 
-Alongside the conversation, Nowhere Morse remembers a few small things in the app's own storage, none of which leave the device or are readable by us:
+Alongside the conversations, Nowhere Morse remembers a few small things in the app's own storage, none of which leave the device or are readable by us:
 
 - your settings — the dot length, and whether to use the flash, the tone, the screen and the dots-and-dashes readout;
 - that you have seen the first steps, so they do not open every launch;

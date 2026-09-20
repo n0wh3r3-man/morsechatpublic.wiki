@@ -26,7 +26,7 @@ At short dot lengths the flash and the screen blink rapidly. If you or anyone ne
 
 ## Your Device
 
-Repeated use of the camera flash draws heavily on the battery and warms the device, and iOS may shut the flash off by itself to protect it. You are responsible for looking after your device, and for your own backups — deleting the app deletes the conversation saved inside it.
+Repeated use of the camera flash draws heavily on the battery and warms the device, and iOS may shut the flash off by itself to protect it. You are responsible for looking after your device, and for your own backups — deleting the app deletes every conversation saved inside it.
 
 ## Rating and the App Store
 

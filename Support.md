@@ -11,12 +11,13 @@ When reporting a problem, please include your app version — it is on **Setting
 
 The first time you open Nowhere Morse it shows these as **First steps**. They are there again whenever you want them, under **Settings → About Nowhere Morse → First steps**.
 
-1. **Type a message.** Write it in the field at the bottom and tap the lamp button.
-2. **Watch it go out.** The message is sent in Morse on the camera flash, as a tone, and as a flash of the whole screen. Tap *Stop* to break off.
-3. **Key a reply.** Hold the pad for each signal — short for a dot, long for a dash. Pause between letters, pause longer between words.
-4. **Read it back.** A moment after you stop keying, what you sent is decoded and added to the conversation.
+1. **Start a conversation.** The app opens on the conversations you have had. Tap the pencil for a new one, or a row to carry on with an old one.
+2. **Type a message.** Write it in the field at the bottom and tap the lamp button.
+3. **Watch it go out.** The message is sent in Morse on the camera flash, as a tone, and as a flash of the whole screen. Tap *Stop* to break off.
+4. **Key a reply.** Hold the pad for each signal — short for a dot, long for a dash. Pause between letters, pause longer between words.
+5. **Read it back.** A moment after you stop keying, what you sent is decoded and added to the conversation.
 
-Tap any message in the conversation to send it again.
+Tap any message in the conversation to send it again. **Back** returns to the list, which keeps the most recent conversation at the top.
 
 ## Frequently Asked Questions
 
@@ -39,7 +40,13 @@ Not every device has one, and the Simulator has none — in that case the toggle
 The service signals of the standard — *understood*, *error*, *wait*, *invitation to transmit*, *start* and *end of work*. They are sent as one run with no gap inside them. **Settings → Prosigns** lists them, and the app recognises them when you key one.
 
 **Where are my messages stored?**
-In the app's own storage on your device. Nothing is uploaded — see the [Privacy Policy](Privacy-Policy). **Settings → Clear conversation** empties it, and deleting the app deletes it too.
+In the app's own storage on your device, conversation by conversation. Nothing is uploaded — see the [Privacy Policy](Privacy-Policy). Swipe a row on the home screen to delete that one, **Settings → Delete all conversations** clears the lot, and deleting the app takes everything with it.
+
+**What are conversations named after?**
+The first message you send in one. Until you have sent anything it is named after the call it opens with, `cq cq de morse k` — the old call to any station listening.
+
+**I updated the app and my messages look like they moved.**
+They did, into the first row of the new list. Everything from before the home screen existed was kept and put in one conversation; nothing was thrown away.
 
 **Does it send anything over the air or the internet?**
 No. The only thing that leaves your phone is light and sound. Two phones talk to each other the way two ships do: one signals, the other reads.

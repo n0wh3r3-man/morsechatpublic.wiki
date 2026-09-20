@@ -5,8 +5,8 @@ window into a signalling lamp.
 
 Type a message and it goes out in Morse on the camera flash, as a tone and as a
 flash of the screen; key a reply back in on the pad with your thumb and it comes
-back as text. Everything happens on the device — the only thing that leaves the
-phone is light and sound.
+back as text. Every exchange is kept as its own conversation, and everything happens
+on the device — the only thing that leaves the phone is light and sound.
 
 ## Pages
 
