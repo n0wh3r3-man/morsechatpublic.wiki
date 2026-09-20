@@ -1,15 +1,15 @@
-# Signal Lamp Support
+# Nowhere Morse Support
 
 Need a hand, found a bug, or have an idea? Get in touch:
 
 - **Email:** [info@nowhereman.eu](mailto:info@nowhereman.eu)
 - **Issues:** [github.com/n0wh3r3-man/morsechatpublic/issues](https://github.com/n0wh3r3-man/morsechatpublic/issues)
 
-When reporting a problem, please include your app version — it is on **Settings → About Signal Lamp** — and what you were doing when it happened.
+When reporting a problem, please include your app version — it is on **Settings → About Nowhere Morse** — and what you were doing when it happened.
 
 ## Quick Start
 
-The first time you open Signal Lamp it shows these as **First steps**. They are there again whenever you want them, under **Settings → About Signal Lamp → First steps**.
+The first time you open Nowhere Morse it shows these as **First steps**. They are there again whenever you want them, under **Settings → About Nowhere Morse → First steps**.
 
 1. **Type a message.** Write it in the field at the bottom and tap the lamp button.
 2. **Watch it go out.** The message is sent in Morse on the camera flash, as a tone, and as a flash of the whole screen. Tap *Stop* to break off.
@@ -48,19 +48,19 @@ No. The only thing that leaves your phone is light and sound. Two phones talk to
 English and Spanish. It follows whatever your phone is set to, so there is nothing to choose in the app. The dots and dashes are the same in both — Morse is one alphabet.
 
 **How do I show the first steps again?**
-**Settings → About Signal Lamp → First steps**. Reading them a second time changes nothing else.
+**Settings → About Nowhere Morse → First steps**. Reading them a second time changes nothing else.
 
 **How do I rate it, or leave a review?**
-**Settings → About Signal Lamp → Rate Signal Lamp**. The app also asks once after you have had it a month, again at three months and once more at six — never while a message is going out. If you would rather write than rate, the email address at the top of this page reaches a person.
+**Settings → About Nowhere Morse → Rate Nowhere Morse**. The app also asks once after you have had it a month, again at three months and once more at six — never while a message is going out. If you would rather write than rate, the email address at the top of this page reaches a person.
 
 ## A word of care
 
 The flash and the screen blink rapidly at low dot lengths. If you or anyone watching is sensitive to flashing light, use a longer dot length or turn the flash and screen off in **Settings → Sending** and use the tone.
 
-Do not signal at drivers, pilots or anyone else who could be dazzled, and do not rely on Signal Lamp as a way of calling for help. See [Conditions](Conditions).
+Do not signal at drivers, pilots or anyone else who could be dazzled, and do not rely on Nowhere Morse as a way of calling for help. See [Conditions](Conditions).
 
 ## Support the project
 
-Signal Lamp is free, with no ads and no tracking. If it gave you some pleasure, a donation goes towards keeping it maintained:
+Nowhere Morse is free, with no ads and no tracking. If it gave you some pleasure, a donation goes towards keeping it maintained:
 
 [![Donate with PayPal button](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif "PayPal - The safer, easier way to pay online!")](https://www.paypal.com/donate/?hosted_button_id=W48JKCX5UXTBN)
