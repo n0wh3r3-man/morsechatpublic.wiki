@@ -1,4 +1,4 @@
-# Morse
+# Signal Lamp
 
 An iOS port of **MorseChat**, a Windows Phone Silverlight app that turned a chat
 window into a signalling lamp.
@@ -19,7 +19,7 @@ phone is light and sound.
 
 ## Support
 
-Morse is free, with no ads and no tracking. If it is useful to you, a donation helps
+Signal Lamp is free, with no ads and no tracking. If it is useful to you, a donation helps
 keep it maintained:
 
 [![Donate with PayPal button](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif "PayPal - The safer, easier way to pay online!")](https://www.paypal.com/donate/?hosted_button_id=W48JKCX5UXTBN)

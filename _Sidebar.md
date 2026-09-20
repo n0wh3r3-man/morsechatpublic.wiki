@@ -1,4 +1,4 @@
-### Morse
+### Signal Lamp
 
 **[Home](Home)**
 

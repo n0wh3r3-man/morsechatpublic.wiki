@@ -2,11 +2,11 @@
 
 **Effective date: September 20, 2026**
 
-These conditions cover your use of the Morse app for iPhone and iPad, published by David Galindo ("we"). By using the app you accept them. If you do not, please do not use it.
+These conditions cover your use of the Signal Lamp app for iPhone and iPad, published by David Galindo ("we"). By using the app you accept them. If you do not, please do not use it.
 
 ## The App
 
-Morse is provided free of charge. There is nothing to buy, no subscription, and no account to create.
+Signal Lamp is provided free of charge. There is nothing to buy, no subscription, and no account to create.
 
 We may change or discontinue the app, or these conditions, at any time. A changed version of these conditions will be published on this page with an updated effective date.
 
@@ -14,7 +14,7 @@ The app is offered in English and Spanish, and follows whatever language your de
 
 ## Not for Emergencies
 
-**Do not rely on Morse to call for help.** It is an app for the pleasure of signalling, not a safety device. A phone runs out of battery, grows too hot to keep its flash lit, and can only be read by someone who happens to be looking and happens to know Morse. In an emergency, call the emergency services.
+**Do not rely on Signal Lamp to call for help.** It is an app for the pleasure of signalling, not a safety device. A phone runs out of battery, grows too hot to keep its flash lit, and can only be read by someone who happens to be looking and happens to know Morse. In an emergency, call the emergency services.
 
 ## Signalling Responsibly
 
@@ -30,7 +30,7 @@ Repeated use of the camera flash draws heavily on the battery and warms the devi
 
 ## Rating and the App Store
 
-Morse invites you to rate it — from **Settings → About Morse → Rate Morse**, and by asking once after a month, again at three months and once more at six. It is an invitation and nothing more: there is nothing to unlock, nothing is withheld, and nothing about the app changes whether you rate it, rate it badly, or never do.
+Signal Lamp invites you to rate it — from **Settings → About Signal Lamp → Rate Signal Lamp**, and by asking once after a month, again at three months and once more at six. It is an invitation and nothing more: there is nothing to unlock, nothing is withheld, and nothing about the app changes whether you rate it, rate it badly, or never do.
 
 The prompt and the review are Apple's, and what you do with them falls under your agreement with Apple, not with us.
 
@@ -44,7 +44,7 @@ What you write stays yours. We claim no rights over it and we never receive a co
 
 ## No Warranty
 
-Morse is provided "as is", without warranty of any kind. We do not promise that it will be uninterrupted, error-free, or fit for any particular purpose.
+Signal Lamp is provided "as is", without warranty of any kind. We do not promise that it will be uninterrupted, error-free, or fit for any particular purpose.
 
 In particular, reading Morse by hand depends on timing: a message keyed unevenly will be decoded as different letters, and we do not guarantee that anything sent or read with the app is correct.
 
