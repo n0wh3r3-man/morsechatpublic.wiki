@@ -144,10 +144,51 @@ never lights a torch, starts the audio engine, or writes to the app's own settin
 
 ## Concurrency
 
-Swift 5 language mode. Everything that touches state — the services, the view models,
-`Composition` — is `@MainActor`; the audio render block is the one exception, and it
-is deliberately a plain closure reading two fields the main thread writes. Moving to
-the Swift 6 language mode has not been attempted.
+`SWIFT_VERSION: 6.0` with `SWIFT_STRICT_CONCURRENCY: complete`. A clean build
+produces no warnings.
+
+Everything that touches state is `@MainActor`: the services, the view models and
+`Composition`. The app is one screen driven by one hand, so there is no second actor
+worth having — the only thread that is genuinely somewhere else is the audio render
+thread.
+
+### The one place the compiler will believe a lie
+
+`AVAudioSourceNode`'s render block is not `@Sendable`, so a closure written inline
+**inherits the isolation of wherever it was created**. Written in a `@MainActor`
+init, it type-checks as main-actor code — and then AVAudioEngine calls it on the
+real-time audio thread. It compiles clean under strict concurrency and races anyway:
+
+```swift
+// Compiles. Wrong. `self` is @MainActor; this block is not.
+AVAudioSourceNode { [weak self] _, _, frames, buffers in
+    self?.amplitude += self?.rampPerSample ?? 0
+    ...
+}
+```
+
+The fix is to give the render thread its own state. `ToneRenderer` is a separate
+`@unchecked Sendable` class holding the phase and the envelope; the block captures
+it and never `self`, and it is marked `@Sendable` so the compiler stops offering to
+pretend:
+
+```swift
+AVAudioSourceNode { @Sendable _, _, frameCount, audioBufferList in
+    renderer.render(into: audioBufferList, frames: Int(frameCount))
+    return noErr
+}
+```
+
+Main thread and audio thread meet at one `OSAllocatedUnfairLock` holding a single
+float, the requested amplitude. The render thread reads it with
+`withLockIfAvailable`, so it never waits: if the main thread is mid-write, the
+envelope keeps the target it already had until the next buffer, which at 5 ms of
+ramp is inaudible. Taking a blocking lock on the render thread is the thing to avoid
+here, not the race.
+
+The other two closures handed to the platform are honest about where they run. The
+keyer's idle `Timer` is scheduled from the main actor onto the main run loop, and
+the view model's Combine `sink` only ever receives from `@MainActor` publishers.
 
 ## Signing
 

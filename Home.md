@@ -22,7 +22,7 @@ phone is light and sound.
 
 ## At a glance
 
-- **Language** Swift, in the Swift 5 language mode
+- **Language** Swift 6 language mode, strict concurrency `complete`
 - **UI** SwiftUI, dark only, iPhone and iPad
 - **Minimum** iOS 17.0
 - **Bundle id** `eu.nowhereman.MorseChat`

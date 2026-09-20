@@ -16,7 +16,7 @@ MorseChat/
     MorseTransmitter.swift   Plays a stream out, scheduled against a deadline
     MorseKeyer.swift         Reads presses into a stream, off an injected clock
     TorchController.swift    AVCaptureDevice torch
-    ToneGenerator.swift      AVAudioEngine sine with a ramped envelope
+    ToneGenerator.swift      AVAudioEngine sine; ToneRenderer owns the audio thread
     ConversationStore.swift  JSON in the documents directory, plus an in-memory one
   ViewModels/                ObservableObject. No SwiftUI
     ConversationViewModel.swift  The main screen
