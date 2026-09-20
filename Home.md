@@ -25,7 +25,3 @@ keep it maintained:
 [![Donate with PayPal button](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif "PayPal - The safer, easier way to pay online!")](https://www.paypal.com/donate/?hosted_button_id=W48JKCX5UXTBN)
 
 Looking for help rather than a way to donate? See [Support](Support).
-
-## Credits
-
-Original app by *no where man* ([nowhereman.eu](http://www.nowhereman.eu)).
