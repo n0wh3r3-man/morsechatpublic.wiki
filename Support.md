@@ -5,9 +5,11 @@ Need a hand, found a bug, or have an idea? Get in touch:
 - **Email:** [info@nowhereman.eu](mailto:info@nowhereman.eu)
 - **Issues:** [github.com/n0wh3r3-man/morsechatpublic/issues](https://github.com/n0wh3r3-man/morsechatpublic/issues)
 
-When reporting a problem, please include your app version and what you were doing when it happened.
+When reporting a problem, please include your app version — it is on **Settings → About Morse** — and what you were doing when it happened.
 
 ## Quick Start
+
+The first time you open Morse it shows these as **First steps**. They are there again whenever you want them, under **Settings → About Morse → First steps**.
 
 1. **Type a message.** Write it in the field at the bottom and tap the lamp button.
 2. **Watch it go out.** The message is sent in Morse on the camera flash, as a tone, and as a flash of the whole screen. Tap *Stop* to break off.
@@ -41,6 +43,15 @@ In the app's own storage on your device. Nothing is uploaded — see the [Privac
 
 **Does it send anything over the air or the internet?**
 No. The only thing that leaves your phone is light and sound. Two phones talk to each other the way two ships do: one signals, the other reads.
+
+**What language is the app in?**
+English and Spanish. It follows whatever your phone is set to, so there is nothing to choose in the app. The dots and dashes are the same in both — Morse is one alphabet.
+
+**How do I show the first steps again?**
+**Settings → About Morse → First steps**. Reading them a second time changes nothing else.
+
+**How do I rate it, or leave a review?**
+**Settings → About Morse → Rate Morse**. The app also asks once after you have had it a month, again at three months and once more at six — never while a message is going out. If you would rather write than rate, the email address at the top of this page reaches a person.
 
 ## A word of care
 
