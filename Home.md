@@ -16,19 +16,6 @@ phone is light and sound.
 | [Privacy Policy](Privacy-Policy) | What we collect (nothing) |
 | [Conditions](Conditions) | Conditions of use |
 | [Morse Code](Morse-Code) | The alphabet, the timing, the prosigns, and how they are encoded and read |
-| [Architecture](Architecture) | How the code is laid out and what the layering forbids |
-| [Porting Notes](Porting-Notes) | What the Windows Phone original did, and what replaced each piece |
-| [Building and Testing](Building-and-Testing) | Generating the project, building, running, testing |
-
-## At a glance
-
-- **Language** Swift 6 language mode, strict concurrency `complete`
-- **UI** SwiftUI, dark only, iPhone and iPad
-- **Minimum** iOS 17.0
-- **Bundle id** `eu.nowhereman.MorseChat`
-- **Standard** ITU-R M.1677-1
-- **Network** none at all
-- **Tests** 65 Swift Testing cases in 7 suites, none of them timed
 
 ## Support
 
